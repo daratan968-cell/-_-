@@ -596,6 +596,21 @@ h3 {
   opacity: 0.35;
 }
 
+.fullscreen-status {
+  align-self: center;
+  max-width: 260px;
+  padding: 8px 10px;
+  border: 1px solid rgba(184, 250, 108, 0.35);
+  background: rgba(9, 14, 10, 0.96);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.fullscreen-status[hidden] {
+  display: none;
+}
+
 .progress-track {
   position: fixed;
   z-index: 11;
